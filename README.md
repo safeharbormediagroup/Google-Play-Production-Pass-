@@ -18,7 +18,7 @@ Development Milestones
 - Raven Rug Agua 3.1 independently released as a playable browser edition.
 - River City Marketplace introduced with 27 neighborhood merchant concepts.
 
-While awaiting production approval for Raven Rug Agua 3, we continued developing the experience and expanding its connection to inventory education and local markets.
+While awaiting production approval for Raven Rug Agua 3, pulsus continued developing the experience and expanding its connection to inventory education and local markets.
 
 Version 3.1 is already publicly accessible across supported devices without registration or downloads.
 
@@ -40,4 +40,4 @@ It's up from here.
 
 ---
 
-© 2026 PULSUS TECHNOLOGIAE 8. X Safe Harbor Foundation X Peace Love Light All rights reserved.
+© 2026 PULSUS TECHNOLOGIAE 8 X Safe Harbor Foundation X Peace Love Light All rights reserved.
